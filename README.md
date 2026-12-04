@@ -40,6 +40,7 @@ From inside `BITS_Retail_Assignment_Submission`:
 streamlit run Interactive_Dashboard.py
 ```
 Open the local URL displayed in your terminal (typically `http://localhost:8501`).
+# live demo link: https://bhavana998-bits-retail-data-visual-interactive-dashboard-klpipo.streamlit.app/
 
 ---
 
